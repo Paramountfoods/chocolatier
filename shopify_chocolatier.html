@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolatier Supplies - Retail & Wholesale</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f1e3;
+        }
+        .text-chocolate { color: #5c351c; }
+        .bg-chocolate { background-color: #5c351c; }
+        .border-chocolate { border-color: #5c351c; }
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="min-h-screen flex flex-col">
+
+        <!-- Header -->
+        <header class="bg-white shadow-sm sticky top-0 z-50">
+            <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+                <!-- Logo -->
+                <a href="#" class="page-link" data-target="home">
+                    <img src="uploaded:nO bACKGROUND LOGO.png-61ab9acb-ef78-4c90-a5bf-91b5d8687744" alt="Paramount Foods logo" class="h-16 w-auto">
+                </a>
+
+                <!-- Desktop Menu -->
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="#" class="text-lg text-gray-700 hover:text-chocolate transition-colors duration-300 page-link" data-target="shop">Shop</a></li>
+                    <li><a href="#" class="text-lg text-gray-700 hover:text-chocolate transition-colors duration-300 page-link" data-target="wholesale">Wholesale</a></li>
+                    <li><a href="#" class="text-lg text-gray-700 hover:text-chocolate transition-colors duration-300 page-link" data-target="contact">Contact</a></li>
+                </ul>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-4">
+                <ul class="flex flex-col items-center space-y-4">
+                    <li><a href="#" class="text-lg text-gray-700 hover:text-chocolate transition-colors duration-300 page-link" data-target="shop">Shop</a></li>
+                    <li><a href="#" class="text-lg text-gray-700 hover:text-chocolate transition-colors duration-300 page-link" data-target="wholesale">Wholesale</a></li>
+                    <li><a href="#" class="text-lg text-gray-700 hover:text-chocolate transition-colors duration-300 page-link" data-target="contact">Contact</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Main Content Area with Pages -->
+        <main class="flex-grow">
+            <!-- Home Page -->
+            <section id="home" class="page active py-20 px-4">
+                <div class="container mx-auto flex flex-col md:flex-row items-center gap-8">
+                    <div class="w-full md:w-1/2 text-center md:text-left">
+                        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-chocolate mb-4 leading-tight">
+                            Craft Your Chocolate Masterpiece
+                        </h1>
+                        <p class="text-xl text-gray-600 mb-8">
+                            The finest cocoa products sourced directly from Ghana.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                            <a href="#" class="px-6 py-3 bg-chocolate text-white text-lg font-medium rounded-full shadow-lg hover:bg-gray-800 transition-colors duration-300 page-link" data-target="shop">
+                                Shop Retail
+                            </a>
+                            <a href="#" class="px-6 py-3 border-2 border-chocolate text-chocolate text-lg font-medium rounded-full shadow-lg hover:bg-chocolate hover:text-white transition-colors duration-300 page-link" data-target="wholesale">
+                                Wholesale Inquiry
+                            </a>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 mt-8 md:mt-0">
+                        <img src="https://placehold.co/800x600/5c351c/FFFFFF?text=Premium+Cocoa" alt="Premium Cocoa Products" class="rounded-3xl shadow-2xl w-full h-auto">
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Shop Page (New Parent Page) -->
+            <section id="shop" class="page py-20 px-4 bg-gray-100">
+                <div class="container mx-auto text-center">
+                    <h2 class="text-4xl font-bold text-chocolate mb-12">Shop Our Products</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Card for Cocoa Products -->
+                        <div class="bg-white rounded-3xl shadow-xl overflow-hidden transform transition-transform duration-300 hover:scale-105">
+                            <img src="https://placehold.co/600x400/5c351c/FFFFFF?text=Cocoa+Products" alt="Cocoa Products" class="w-full h-48 object-cover">
+                            <div class="p-8">
+                                <h3 class="text-2xl font-semibold text-chocolate mb-2">Cocoa Products</h3>
+                                <p class="text-gray-600 mb-4">High-quality cocoa powders and nibs for all your chocolate-making needs.</p>
+                                <a href="#" class="px-6 py-3 bg-chocolate text-white font-medium rounded-full hover:bg-gray-800 transition-colors duration-300 page-link" data-target="cocoa-products">
+                                    Shop Now
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Card for Butters & Oils -->
+                        <div class="bg-white rounded-3xl shadow-xl overflow-hidden transform transition-transform duration-300 hover:scale-105">
+                            <img src="https://placehold.co/600x400/5c351c/FFFFFF?text=Butters+%26+Oils" alt="Butters & Oils" class="w-full h-48 object-cover">
+                            <div class="p-8">
+                                <h3 class="text-2xl font-semibold text-chocolate mb-2">Butters & Oils</h3>
+                                <p class="text-gray-600 mb-4">Pure and natural butters and oils perfect for culinary and cosmetic use.</p>
+                                <a href="#" class="px-6 py-3 bg-chocolate text-white font-medium rounded-full hover:bg-gray-800 transition-colors duration-300 page-link" data-target="butters-oils">
+                                    Shop Now
+                                </a>
+                            </div>
+                        </div>
+                         <!-- Card for Spices -->
+                        <div class="bg-white rounded-3xl shadow-xl overflow-hidden transform transition-transform duration-300 hover:scale-105">
+                            <img src="https://placehold.co/600x400/5c351c/FFFFFF?text=Spices" alt="Spices" class="w-full h-48 object-cover">
+                            <div class="p-8">
+                                <h3 class="text-2xl font-semibold text-chocolate mb-2">Spices</h3>
+                                <p class="text-gray-600 mb-4">Aromatic spices to add depth and flavor to your dishes.</p>
+                                <a href="#" class="px-6 py-3 bg-chocolate text-white font-medium rounded-full hover:bg-gray-800 transition-colors duration-300 page-link" data-target="spices">
+                                    Shop Now
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Card for Breakfast -->
+                        <div class="bg-white rounded-3xl shadow-xl overflow-hidden transform transition-transform duration-300 hover:scale-105">
+                            <img src="https://placehold.co/600x400/5c351c/FFFFFF?text=Breakfast" alt="Breakfast" class="w-full h-48 object-cover">
+                            <div class="p-8">
+                                <h3 class="text-2xl font-semibold text-chocolate mb-2">Breakfast</h3>
+                                <p class="text-gray-600 mb-4">Wholesome and delicious African breakfast essentials.</p>
+                                <a href="#" class="px-6 py-3 bg-chocolate text-white font-medium rounded-full hover:bg-gray-800 transition-colors duration-300 page-link" data-target="breakfast">
+                                    Shop Now
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Card for Other Foods -->
+                        <div class="bg-white rounded-3xl shadow-xl overflow-hidden transform transition-transform duration-300 hover:scale-105">
+                            <img src="https://placehold.co/600x400/5c351c/FFFFFF?text=Other+Foods" alt="Other Foods" class="w-full h-48 object-cover">
+                            <div class="p-8">
+                                <h3 class="text-2xl font-semibold text-chocolate mb-2">Other Foods</h3>
+                                <p class="text-gray-600 mb-4">Explore a variety of other high-quality food products.</p>
+                                <a href="#" class="px-6 py-3 bg-chocolate text-white font-medium rounded-full hover:bg-gray-800 transition-colors duration-300 page-link" data-target="other-foods">
+                                    Shop Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Product Category Pages -->
+            <section id="cocoa-products" class="page py-20 px-4 bg-white">
+                <div class="container mx-auto text-center">
+                    <a href="#" class="page-link text-chocolate hover:underline font-medium mb-8 inline-block" data-target="shop">&larr; Back to Shop</a>
+                    <h2 class="text-4xl font-bold text-chocolate mb-12">Cocoa Products</h2>
+                    <div id="cocoa-products-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                </div>
+            </section>
+            
+            <section id="butters-oils" class="page py-20 px-4 bg-white">
+                <div class="container mx-auto text-center">
+                    <a href="#" class="page-link text-chocolate hover:underline font-medium mb-8 inline-block" data-target="shop">&larr; Back to Shop</a>
+                    <h2 class="text-4xl font-bold text-chocolate mb-12">Butters & Oils</h2>
+                    <div id="butters-oils-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                </div>
+            </section>
+            
+            <section id="spices" class="page py-20 px-4 bg-white">
+                <div class="container mx-auto text-center">
+                    <a href="#" class="page-link text-chocolate hover:underline font-medium mb-8 inline-block" data-target="shop">&larr; Back to Shop</a>
+                    <h2 class="text-4xl font-bold text-chocolate mb-12">Premium Spices</h2>
+                    <div id="spices-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                </div>
+            </section>
+            
+            <section id="breakfast" class="page py-20 px-4 bg-gray-100">
+                <div class="container mx-auto text-center">
+                    <a href="#" class="page-link text-chocolate hover:underline font-medium mb-8 inline-block" data-target="shop">&larr; Back to Shop</a>
+                    <h2 class="text-4xl font-bold text-chocolate mb-12">Breakfast Essentials</h2>
+                    <div id="breakfast-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                </div>
+            </section>
+            
+            <section id="other-foods" class="page py-20 px-4 bg-gray-100">
+                <div class="container mx-auto text-center">
+                    <a href="#" class="page-link text-chocolate hover:underline font-medium mb-8 inline-block" data-target="shop">&larr; Back to Shop</a>
+                    <h2 class="text-4xl font-bold text-chocolate mb-12">Other Foods</h2>
+                    <div id="other-foods-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+                </div>
+            </section>
+            
+            <!-- Dedicated Product Details Page Template -->
+            <section id="product-details-page" class="page py-20 px-4 bg-gray-100">
+                <div class="container mx-auto">
+                    <a href="#" class="page-link text-chocolate hover:underline font-medium mb-8 inline-block" data-target="shop">&larr; Back to Shop</a>
+                    <div class="bg-white rounded-3xl shadow-xl p-8 md:p-16 flex flex-col md:flex-row items-center gap-12">
+                        <!-- Product Image -->
+                        <div class="md:w-1/2">
+                            <img id="product-image" src="" alt="" class="rounded-2xl w-full h-auto shadow-lg">
+                        </div>
+                        <!-- Product Details -->
+                        <div class="md:w-1/2 text-center md:text-left">
+                            <h1 id="product-title" class="text-4xl font-bold text-chocolate mb-4"></h1>
+                            <div id="product-description" class="text-gray-600 text-lg mb-6"></div>
+                            
+                            <div class="flex items-center justify-center md:justify-start gap-4 mb-6">
+                                <label for="product-weight-select" class="text-gray-700 font-semibold">Select Pack Size:</label>
+                                <select id="product-weight-select" class="bg-gray-200 text-gray-700 px-4 py-2 rounded-full border-2 border-transparent focus:border-chocolate focus:outline-none transition-all duration-300"></select>
+                            </div>
+                            
+                            <button id="add-to-cart-btn-detailed" class="px-8 py-4 bg-chocolate text-white text-xl font-medium rounded-full hover:bg-gray-800 transition-colors duration-300">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Wholesale Page -->
+            <section id="wholesale" class="page py-20 px-4 bg-gray-100">
+                <div class="container mx-auto text-center">
+                    <h2 class="text-4xl font-bold text-chocolate mb-4">Wholesale Partnerships</h2>
+                    <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                        Are you a professional chocolatier or bakery looking for bulk supplies? We offer competitive pricing and reliable sourcing for all your needs.
+                    </p>
+                    <a href="#" class="px-8 py-4 bg-chocolate text-white text-xl font-medium rounded-full shadow-lg hover:bg-gray-800 transition-colors duration-300 page-link" data-target="contact">
+                        Contact Us for a Quote
+                    </a>
+                </div>
+            </section>
+            
+            <!-- Contact Page -->
+            <section id="contact" class="page py-20 px-4 bg-gray-100">
+                <div class="container mx-auto">
+                    <div class="bg-white rounded-3xl shadow-xl p-8 md:p-16 max-w-3xl mx-auto text-center">
+                        <h2 class="text-4xl font-bold text-chocolate mb-4">Get In Touch</h2>
+                        <p class="text-gray-600 mb-8">We'd love to hear from you. Send us a message and we'll get back to you as soon as possible.</p>
+                        <form class="space-y-6">
+                            <div>
+                                <input type="text" placeholder="Your Name" class="w-full px-5 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-chocolate transition-all duration-300">
+                            </div>
+                            <div>
+                                <input type="email" placeholder="Your Email" class="w-full px-5 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-chocolate transition-all duration-300">
+                            </div>
+                            <div>
+                                <textarea placeholder="Your Message" rows="5" class="w-full px-5 py-3 border border-gray-300 rounded-3xl focus:outline-none focus:ring-2 focus:ring-chocolate transition-all duration-300"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 bg-chocolate text-white text-xl font-medium rounded-full hover:bg-gray-800 transition-colors duration-300">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-chocolate text-white py-8 mt-auto">
+            <div class="container mx-auto px-4 text-center">
+                <p>&copy; 2024 Paramount Foods. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Custom Modal for Alerts (Instead of alert()) -->
+    <div id="modal-container" class="fixed inset-0 z-50 hidden items-center justify-center bg-black bg-opacity-50">
+        <div class="bg-white p-8 rounded-xl shadow-2xl text-center max-w-sm mx-4 transform transition-transform duration-300 scale-95">
+            <p id="modal-message" class="text-xl font-semibold text-gray-800 mb-6"></p>
+            <button id="modal-close" class="px-6 py-2 bg-chocolate text-white rounded-full font-medium hover:bg-gray-800 transition-colors duration-300">OK</button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const pageLinks = document.querySelectorAll('.page-link');
+            const pages = document.querySelectorAll('.page');
+            const modalContainer = document.getElementById('modal-container');
+            const modalMessage = document.getElementById('modal-message');
+            const modalCloseButton = document.getElementById('modal-close');
+            const productWeightSelect = document.getElementById('product-weight-select');
+            const detailedAddToCartButton = document.getElementById('add-to-cart-btn-detailed');
+
+            // Product Data
+            const products = [
+                {
+                    id: 'cocoa-nibs',
+                    name: 'Raw Cocoa Nibs',
+                    category: ['cocoa-products'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Cocoa+Nibs',
+                    summary: 'For the UK and European artisan chocolatier, baker, and brewer, authenticity starts with the best ingredients. Our premium cocoa nibs, directly sourced from the fertile lands of Ghana, are the purest form of chocolate.',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">Unleash Authentic Flavour: Premium Ghanaian Cocoa Nibs</h3>
+                        <p class="mb-4">For the UK and European artisan chocolatier, baker, and brewer, authenticity starts with the best ingredients. Our premium cocoa nibs, directly sourced from the fertile lands of Ghana, are the purest form of chocolate. These crunchy, nutrient-dense fragments of the roasted cocoa bean are your key to adding a deep, complex, and unadulterated chocolate flavour to your creations.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Choose Our Ghanaian Cocoa Nibs?</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Exceptional Quality & Origin:</strong> Ghana is globally recognised for producing some of the finest cocoa beans, known for their balanced and rich flavour profile. Our nibs are a direct reflection of this quality, offering a clean, intense taste without any bitterness.</li>
+                            <li><strong>The Heart of the Cocoa Bean:</strong> Cocoa nibs are the essence of chocolate. As the purest, least-processed form, they are packed with antioxidants, fibre, and minerals, making them a "superfood" ingredient that adds both flavour and nutritional value.</li>
+                            <li><strong>Versatile Culinary Application:</strong>
+                                <ul class="list-disc list-inside ml-5 space-y-1">
+                                    <li><strong>For Chocolate Making:</strong> Grind them to make your own "bean-to-bar" chocolate. Use them to add a delightful, crunchy texture to your chocolate bars, truffles, and bonbons.</li>
+                                    <li><strong>For Baking:</strong> Sprinkle them into cookies, brownies, cakes, or muffins for a satisfying crunch and a rich chocolatey depth.</li>
+                                    <li><strong>For Brewing:</strong> Infuse them into craft beers, stouts, or spirits to create unique, chocolate-forward flavour notes.</li>
+                                    <li><strong>For Confectionery:</strong> A perfect topping for ice cream, yogurts, and desserts, providing both texture and flavour.</li>
+                                <li><strong>Ethical & Sustainable Sourcing:</strong> Our commitment to a transparent and fair supply chain means we work directly with Ghanaian farmers. By choosing our cocoa nibs, you're supporting ethical labour practices and sustainable farming, allowing you to create with integrity.</li>
+                                <li><strong>A Health-Conscious Choice:</strong> Low in sugar and carbohydrates, and high in fibre and antioxidants, cocoa nibs are an ideal ingredient for health-conscious consumers and professional kitchens alike.</li>
+                            </ul>
+                            
+                        </ul>
+
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>100% Pure & Unroasted:</strong> The natural state of the cocoa bean, simply broken into fragments.</li>
+                            <li><strong>Food Grade Certified:</strong> Safe and perfect for all culinary uses.</li>
+                            <li><strong>Sourced from Ghana:</strong> A mark of quality and exceptional flavour.</li>
+                            <li><strong>Ideal for a Range of Applications:</strong> From 'bean-to-bar' to toppings and infusions.</li>
+                            <li><strong>Bulk & Retail Options:</strong> Available in a variety of sizes to suit your business needs.</li>
+                        </ul>
+                        <p>Add the authentic taste and satisfying texture of pure cocoa to your creations. Order our premium Ghanaian Cocoa Nibs today and elevate your craft.</p>
+                    `,
+                    variants: [
+                        { weight: '1KG', price: 24.99 },
+                        { weight: '5KG', price: 116.49 },
+                        { weight: '10KG', price: 221.45 },
+                        { weight: '25KG', price: 524.95 }
+                    ]
+                },
+                {
+                    id: 'cocoa-butter',
+                    name: 'Cocoa Butter',
+                    category: ['cocoa-products', 'butters-oils'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Cocoa+Butter',
+                    summary: 'For the discerning UK and European chocolatier, quality is paramount. Our unrefined, food-grade cocoa butter is the indispensable ingredient you\'ve been searching for.',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">Elevate Your Craft with Premium Ghanaian Cocoa Butter</h3>
+                        <p class="mb-4">For the discerning UK and European chocolatier, quality is paramount. Our unrefined, food-grade cocoa butter is the indispensable ingredient you've been searching for. Sourced directly from the world-renowned cocoa farms of Ghana, this pure butter is your secret to creating exquisite chocolate with a professional finish, a flawless snap, and a superior mouthfeel.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Choose Our Ghanaian Cocoa Butter for Chocolate Making?</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Exceptional Quality & Purity:</strong> Ghana is celebrated for its high-grade cocoa beans. Our cocoa butter is a direct result of this excellence, offering a pure, unadulterated product free from additives. Its natural, rich cocoa aroma will infuse your creations with an authentic, deep chocolate flavour.</li>
+                            <li><strong>The Key to Perfect Tempering:</strong> Achieve the ideal crystallization and gloss every time. The stable fat composition of our Ghanaian cocoa butter makes it the perfect choice for tempering chocolate, ensuring a smooth, uniform texture and that satisfying, audible "snap."</li>
+                            <li><strong>Enhance Flavour and Texture:</strong> Go beyond the basics. Our cocoa butter can be used to add a velvety, luxurious richness to your chocolate bars, truffles, and bonbons. It's the essential component for crafting white chocolate and can also be used to thin out chocolate for coating, without compromising quality.</li>
+                            <li><strong>Ethically Sourced, Sustainably Produced:</strong> We are committed to a transparent supply chain. By choosing our cocoa butter, you are directly supporting fair wages for Ghanaian farmers and sustainable farming practices, making your final product not only delicious but also ethically sound.</li>
+                            <li><strong>Versatile for All Chocolate Applications:</strong> Whether you're a professional pastry chef, a small-batch artisan, or a dedicated home chocolatier, this cocoa butter is perfect for all your needs. Use it for moulding, enrobing, and adding depth to your confectionery masterpieces.</li>
+                        </ul>
+
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>100% Pure & Unrefined:</strong> All-natural, retaining its potent cocoa properties.</li>
+                            <li><strong>Food Grade Certified:</strong> Safe and ideal for all culinary applications.</li>
+                            <li><strong>Sourced from Ghana:</strong> The benchmark for premium cocoa quality.</li>
+                            <li><strong>Ideal for Tempering:</strong> Guarantees a stable, glossy, and professional finish.</li>
+                            <li><strong>Bulk & Retail Options:</strong> Available in a range of sizes to suit your production needs.</li>
+                        </ul>
+                        <p>Unleash your creativity and perfect your chocolate-making technique. Order our pure Ghanaian Cocoa Butter today and taste the difference that true quality makes.</p>
+                    `,
+                    variants: [
+                        { weight: '1KG', price: 32.95 },
+                        { weight: '5KG', price: 140.95 },
+                        { weight: '10KG', price: 269.99 },
+                        { weight: '25KG', price: 664.99 }
+                    ]
+                },
+                {
+                    id: 'shea-butter',
+                    name: 'Pure Shea Butter',
+                    category: ['butters-oils'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Shea+Butter',
+                    summary: 'Unlock the ancient beauty ritual of West Africa with our premium, 100% pure Ghanaian Shea Butter. Revered for centuries as "nature\'s most effective moisturiser," this rich, creamy butter is a powerhouse of natural goodness.',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">The Golden Secret of Africa: Pure Ghanaian Shea Butter</h3>
+                        <p class="mb-4">Unlock the ancient beauty ritual of West Africa with our premium, 100% pure Ghanaian Shea Butter. Revered for centuries as "nature's most effective moisturiser," this rich, creamy butter is a powerhouse of natural goodness. Sourced directly from local women's cooperatives in Ghana, our Shea Butter is unrefined, retaining its full spectrum of vitamins, minerals, and fatty acids to provide unparalleled nourishment for your skin and hair.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Ghanaian Shea Butter?</h4>
+                        <p class="mb-4">Ghana is renowned for producing some of the highest-quality Shea nuts in the world. The traditional, hand-crafted process used by local artisans ensures the butter's purity and preserves its potent healing properties. By choosing our Ghanaian Shea Butter, you're not only investing in your skin's health but also empowering female entrepreneurs and supporting sustainable community development.</p>
+
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Key Benefits for Your Skin & Hair:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Intense, Deep Hydration:</strong> Our Shea Butter melts into a silky oil on contact with your skin, providing long-lasting hydration for even the driest areas like elbows, knees, and heels. It creates a protective barrier that locks in moisture, leaving your skin feeling soft, supple, and revitalised.</li>
+                            <li><strong>Soothes & Calms:</strong> Known for its anti-inflammatory properties, Shea Butter can help to soothe irritated skin, reduce redness, and alleviate discomfort from conditions like eczema, psoriasis, and dermatitis.</li>
+                            <li><strong>Reduces the Appearance of Scars & Stretch Marks:</strong> Rich in vitamins A and E, it helps to improve skin elasticity and promote cell regeneration. Regular use can visibly diminish the appearance of stretch marks, scars, and blemishes.</li>
+                            <li><strong>Nourishes & Conditions Hair:</strong> Use it as a deep conditioning treatment, a leave-in moisturiser for dry hair, or to tame frizz and add shine. It can help to nourish the scalp and promote healthier-looking hair.</li>
+                            <li><strong>Versatile & Multi-Purpose:</strong> From a lip balm and hand cream to a soothing after-sun treatment and a base for your DIY beauty creations, this one product can replace a host of others in your beauty cabinet.</li>
+                        </ul>
+
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>100% Pure & Unrefined:</strong> No additives, no chemicals, no fragrances—just the pure, natural butter.</li>
+                            <li><strong>Ethical & Fair Trade Sourced:</strong> Directly from women's co-operatives in Ghana, supporting fair wages and community empowerment.</li>
+                            <li><strong>Vegan & Cruelty-Free:</strong> A completely plant-based and ethical choice.</li>
+                            <li><strong>Rich in Vitamins & Antioxidants:</strong> Packed with vitamins A and E, and essential fatty acids.</li>
+                        </ul>
+
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">How to Use:</h4>
+                        <p class="mb-4">Warm a small amount in your palms until it melts into an oil. Massage onto your skin, hair, or scalp. A little goes a long way!</p>
+                        <p>Embrace the power of nature and transform your skincare routine. Order our pure Ghanaian Shea Butter today and experience the difference.</p>
+                    `,
+                    variants: [
+                        { weight: '1KG', price: 9.99 },
+                        { weight: '5KG', price: 44.95 },
+                        { weight: '10KG', price: 84.99 },
+                        { weight: '25KG', price: 179.95 }
+                    ]
+                },
+                {
+                    id: 'ginger-powder',
+                    name: 'Ginger Powder',
+                    category: ['spices'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Ginger+Powder',
+                    summary: 'Ignite your culinary creations with the vibrant, fiery flavour of our premium Ghanaian Ginger Powder.',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">The Soul of Spice: Premium Ghanaian Ginger Powder</h3>
+                        <p class="mb-4">Ignite your culinary creations with the vibrant, fiery flavour of our premium Ghanaian Ginger Powder. Sourced from the heart of West Africa, our ginger is grown in rich, fertile soil, a perfect environment that gives it a potent and aromatic profile. Meticulously sun-dried and finely ground, this powder captures the intense, zesty essence of fresh ginger, offering a versatile and convenient ingredient for any kitchen in the UK and Europe.</p>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Ghanaian Ginger Powder?</h4>
+                        <p class="mb-4">Ghana has a long-standing reputation for its high-quality spices, and its ginger is no exception. The traditional farming methods and ideal climate result in a ginger root with a uniquely robust and spicy flavour, packed with the potent bioactive compound, gingerol. Our powder is a testament to this quality, delivering a more concentrated flavour than fresh ginger, ensuring a little goes a long way.</p>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Culinary Versatility:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Baking & Confectionery:</strong> A must-have for classic gingerbread, ginger snaps, spiced biscuits, and cakes. It provides a warm, spicy kick that complements both sweet and savoury bakes.</li>
+                            <li><strong>Savoury Dishes:</strong> Perfect for curries, stir-fries, marinades, and stews. It adds a depth of flavour to meats, vegetables, and sauces, particularly in Asian, Indian, and African cuisines.</li>
+                            <li><strong>Beverages:</strong> Create a comforting, warming ginger tea, add a spicy twist to your morning smoothie, or infuse it into craft cocktails and ginger ales.</li>
+                            <li><strong>Seasoning & Rubs:</strong> Mix with other spices to create a dry rub for grilling or roasting, or simply sprinkle on roasted vegetables for an extra layer of flavour.</li>
+                        </ul>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">More Than Just a Spice:</h4>
+                        <p class="mb-4">Beyond its culinary uses, ginger has been a revered natural remedy for centuries. It's widely celebrated for its ability to:</p>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Soothe Nausea & Aid Digestion:</strong> It is a go-to for calming an upset stomach and promoting healthy digestion.</li>
+                            <li><strong>Provide Anti-Inflammatory Support:</strong> The powerful gingerols found in ginger are known to possess anti-inflammatory properties that can help with muscle soreness and general well-being.</li>
+                            <li><strong>Boost Immunity:</strong> Rich in antioxidants, ginger can help support a healthy immune system.</li>
+                        </ul>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>100% Pure & Unadulterated:</strong> Our ginger powder contains no additives, preservatives, or fillers—just pure, ground Ghanaian ginger.</li>
+                            <li><strong>Ethical & Sustainable:</strong> Sourced directly from local farmers in Ghana, supporting fair trade practices and community empowerment.</li>
+                            <li><strong>Potent & Aromatic:</strong> A concentrated flavour profile that delivers a spicy warmth to your dishes.</li>
+                            <li><strong>Convenient & Long-Lasting:</strong> The perfect pantry staple, offering the flavour of fresh ginger with a much longer shelf life.</li>
+                        </ul>
+                        <p>Order your premium Ghanaian Ginger Powder today and add a touch of authentic, West African spice to your kitchen.</p>
+                    `,
+                    variants: [
+                        { weight: '1 Pack (150G)', price: 2.60 },
+                        { weight: '2 Packs (300G Total)', price: 5.10 },
+                        { weight: '3 Packs (450G Total)', price: 7.50 },
+                        { weight: '1 Pack (200G)', price: 4.00 },
+                        { weight: '2 Packs (400G Total)', price: 7.90 },
+                        { weight: '3 Packs (600G Total)', price: 11.55 }
+                    ]
+                },
+                {
+                    id: 'suya-powder',
+                    name: 'Suya Powder',
+                    category: ['spices'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Suya+Powder',
+                    summary: 'Unleash a world of complex, smoky, and spicy flavor with this legendary West African marinade.',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">The Secret to West African Grilling: Authentic Ghanaian Suya Powder</h3>
+                        <p class="mb-4">Unleash a world of complex, smoky, and spicy flavour with our premium Ghanaian Suya Powder. This isn't just a spice blend; it's the legendary marinade that defines the iconic West African street food, suya. Carefully crafted with a traditional recipe and a medley of authentic spices, our powder brings the soul of Ghanaian grilling directly to your UK and European kitchen.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">What is Suya Powder?</h4>
+                        <p class="mb-4">Suya powder is a classic West African spice mix, traditionally used to coat skewered meats before grilling. It's a symphony of flavour, combining roasted peanuts with ground spices like cayenne pepper, ginger, and garlic. The result is a unique, nutty, and fiery powder that creates a crispy, flavourful crust on anything it touches.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Our Ghanaian Suya Powder?</h4>
+                        <p class="mb-4">While popular across West Africa, our suya powder is a testament to the distinct spice traditions of Ghana. It delivers a perfect balance of heat, nuttiness, and aromatic warmth. We ensure our blend uses only the highest quality, ethically sourced ingredients, capturing the genuine flavour profile that makes suya so addictive.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Culinary Versatility:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>The Authentic Suya Experience:</strong> The ultimate dry rub for beef, chicken, lamb, or fish skewers. Simply coat your meat and grill or roast to perfection for a taste of Accra's street food culture.</li>
+                            <li><strong>Elevate Your Barbecue:</strong> Go beyond the traditional. Use our suya powder as a flavour-packed rub for ribs, steaks, burgers, or grilled vegetables. It’s a guaranteed way to make your BBQ unforgettable.</li>
+                            <li><strong>Flavour with a Punch:</strong> Sprinkle it on roasted peanuts, popcorn, or roasted chickpeas for a spicy, savoury snack.</li>
+                            <li><strong>A New Twist on Roasting:</strong> Mix it with a little oil to create a marinade for chicken thighs or a rub for a whole roast, delivering a crispy, spiced skin.</li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Authentic Ghanaian Recipe:</strong> A genuine blend of spices perfected over generations.</li>
+                            <li><strong>100% Pure & Premium:</strong> Made with ethically sourced ingredients and contains no artificial colours, flavours, or preservatives.</li>
+                            <li><strong>Unique Flavour Profile:</strong> A perfect balance of nutty, smoky, and spicy notes.</li>
+                            <li><strong>Versatile & Easy to Use:</strong> An ideal dry rub for grilling and roasting, with endless creative uses.</li>
+                        </ul>
+                        
+                        <p class="mb-4"><strong>Contains Peanuts:</strong> Please be aware this product contains ground peanuts, a key ingredient for its authentic flavour and texture.</p>
+                        
+                        <p>Bring the vibrant taste of West Africa to your home. Order our Authentic Ghanaian Suya Powder today and transform your grilling!</p>
+                    `,
+                    variants: [
+                        { weight: '1 Pack (250G)', price: 4.20 },
+                        { weight: '2 Packs (500G Total)', price: 8.00 },
+                        { weight: '3 Packs (750G Total)', price: 11.85 }
+                    ]
+                },
+                {
+                    id: 'waakye-leaves-powder',
+                    name: 'Waakye Leaves Powder',
+                    category: ['spices'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Waakye+Leaves+Powder',
+                    summary: 'A traditional Ghanaian spice that provides the iconic reddish-brown color and a unique earthy flavor to dishes.',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">Premium Ghanaian Waakye Leaves Powder</h3>
+                        <p class="mb-4">Bring the vibrant taste of Ghana's most beloved dish directly to your kitchen! Our pure Ghanaian Waakye Leaves Powder is the secret ingredient behind the iconic red colour and unique, earthy flavour of the traditional rice and beans dish, Waakye. Meticulously processed from the sun-dried leaves of the Sorghum plant, this powder offers all the authentic essence in a convenient, ready-to-use form for the UK and European market.</p>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Waakye Leaves Powder?</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>The Authentic Touch:</strong> This powder is the concentrated essence of the original Waakye leaves (botanical name: <em>Sorghum bicolor</em>). It provides the distinct reddish-brown hue and subtle, herby flavour that cannot be replicated by any artificial colouring or spice blend.</li>
+                            <li><strong>Convenience & Purity:</strong> Skip the traditional boiling of leaves and messy straining. Our finely ground powder dissolves easily, infusing your dishes with colour and flavour instantly. It is 100% pure, with no additives, preservatives, or fillers, ensuring you get the genuine taste and all the natural benefits.</li>
+                            <li><strong>A Natural Superfood:</strong> Waakye leaves are a powerhouse of natural goodness. They are known to be rich in antioxidants, particularly anthocyanins, which are the same compounds found in blueberries and other superfoods. These can help support a healthy immune system and general well-being.</li>
+                            <li><strong>Culinary Versatility:</strong> While it's the star of the Waakye dish, this powder is a versatile addition to any creative kitchen. Use it to add a natural, vibrant colour to rice dishes, soups, stews, and even sauces. Its earthy notes complement a wide range of savoury recipes.</li>
+                            <li><strong>Ethically Sourced:</strong> We are committed to supporting the communities where our ingredients are grown. Our Waakye Leaves are sourced directly from local farmers in Ghana, ensuring fair wages and sustainable agricultural practices.</li>
+                        </ul>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">How to Use:</h4>
+                        <p class="mb-4">For the perfect Waakye dish, simply add 1-2 teaspoons of our Waakye Leaves Powder to the water when boiling your rice and beans. The amount can be adjusted to achieve your desired colour and flavour intensity.</p>
+                        <p class="mb-4">Taste the difference of true quality and authenticity. Order your Ghanaian Waakye Leaves Powder today and start creating culinary masterpieces!</p>
+                    `,
+                    variants: [
+                        { weight: '1 Pack (100G)', price: 2.75 },
+                        { weight: '2 Packs (200G Total)', price: 5.40 },
+                        { weight: '3 Packs (300G Total)', price: 8.10 },
+                        { weight: '1 Pack (200G)', price: 5.25 },
+                        { weight: '2 Packs (400G Total)', price: 10.40 },
+                        { weight: '3 Packs (600G Total)', price: 15.50 }
+                    ]
+                },
+                {
+                    id: 'cayenne-pepper-powder',
+                    name: 'Premium Ghanaian Cayenne Pepper',
+                    category: ['spices'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Cayenne+Pepper+Powder',
+                    summary: 'Ignite Your Taste Buds: Premium Ghanaian Cayenne Pepper',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">Ignite Your Taste Buds: Premium Ghanaian Cayenne Pepper</h3>
+                        <p class="mb-4">Experience the authentic, fiery kick of West Africa with our premium Ghanaian Cayenne Pepper. Sourced from the sun-drenched farmlands of Ghana, our cayenne is carefully harvested, sun-dried, and finely ground to preserve its intense heat and robust flavour. This is more than just a spice; it's a staple of Ghanaian cuisine and the perfect ingredient to add a bold, spicy depth to your culinary creations in the UK and Europe.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Ghanaian Cayenne Pepper?</h4>
+                        <p class="mb-4">Ghana's equatorial climate and rich soil create the perfect conditions for growing high-quality, potent cayenne peppers. Unlike many generic powders, our Ghanaian cayenne offers a distinctively clean, sharp heat that is both powerful and flavourful. It carries a medium-to-high heat level, typically ranging from 30,000 to 50,000 Scoville Heat Units (SHU), making it a versatile choice for both professional chefs and home cooks who appreciate a genuine spice.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Culinary Versatility:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>The Heat You Crave:</strong> Add a powerful, spicy dimension to curries, stews, soups, and chilli con carne. A small amount goes a long way to awaken your taste buds.</li>
+                            <li><strong>Marinades & Rubs:</strong> Create sizzling marinades for meats and vegetables, or mix it into a dry rub for grilling and roasting to build a deep, spicy crust.</li>
+                            <li><strong>Flavour with a Punch:</strong> Sprinkle on roasted potatoes, popcorn, or even eggs for an immediate boost of heat and flavour.</li>
+                            <li><strong>Beverages:</strong> Add a pinch to hot chocolate or a cocktail for a surprisingly delicious, spicy kick.</li>
+                            <li><strong>Traditional African Dishes:</strong> An essential component in classic Ghanaian and West African recipes, from jolloh rice to shito (a spicy hot pepper sauce).</li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>100% Pure & Unadulterated:</strong> Free from additives, fillers, or artificial colours. Just pure, ground cayenne pepper.</li>
+                            <li><strong>Potent & Flavourful:</strong> Delivers a clean, sharp heat and a robust flavour profile.</li>
+                            <li><strong>Ethical & Sustainable:</strong> Sourced directly from local farmers in Ghana, ensuring a fair price and supporting local communities.</li>
+                            <li><strong>Convenient & Long-Lasting:</strong> A must-have pantry staple that provides intense flavour and heat with a long shelf life.</li>
+                        </ul>
+                        <p>Dare to add a little heat to your life. Order our premium Ghanaian Cayenne Pepper today and transform your cooking!</p>
+                    `,
+                    variants: [
+                        { weight: '1 Pack (200G)', price: 3.75 },
+                        { weight: '2 Packs (400G Total)', price: 7.40 },
+                        { weight: '3 Packs (600G Total)', price: 10.95 }
+                    ]
+                },
+                {
+                    id: 'seven-spice-seasoning',
+                    name: 'Authentic Ghanaian All-Purpose Spice Mix',
+                    category: ['spices'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Seven+Spice+Seasoning',
+                    summary: 'Unlock a world of complex, aromatic flavour with our authentic Ghanaian All-Purpose Spice Mix.',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">The Taste of Tradition: Authentic Ghanaian All-Purpose Spice Mix</h3>
+                        <p class="mb-4">Unlock a world of complex, aromatic flavour with our authentic Ghanaian All-Purpose Spice Mix. This isn't just a seasoning; it's a meticulously crafted blend that captures the very soul of West African cuisine. Expertly combined to deliver a multi-layered profile, our mix features a unique harmony of powerful spices, including Ginger, Cayenne Pepper, Alligator Pepper, Esuro Wisa, Grain of Selim, African Calabash Nutmeg, Aniseed, and Cloves.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Our Ghanaian Spice Mix?</h4>
+                        <p class="mb-4">Our blend is a testament to the rich culinary traditions of Ghana. It brings together the familiar warmth of Ginger and Cayenne with the exotic, citrusy, and nutty notes of indigenous West African spices.</p>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Alligator Pepper (Aframomum melegueta):</strong> Adds a pungent, peppery kick with aromatic undertones.</li>
+                            <li><strong>Esuro Wisa (Piper guineense):</strong> Also known as Ashanti Pepper or West African Black Pepper, it provides a smoky, earthy warmth.</li>
+                            <li><strong>Grain of Selim (Xylopia aethiopica):</strong> Contributes a unique, musky flavour with notes of nutmeg and cubeb pepper.</li>
+                            <li><strong>African Calabash Nutmeg (Monodora myristica):</strong> Lends a deep, aromatic spiciness similar to regular nutmeg but with a more complex, earthy profile.</li>
+                        </ul>
+                        <p class="mb-4">This unique combination creates a flavour that is both fiery and deeply aromatic, making it an indispensable part of any kitchen looking to explore authentic global flavours.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Culinary Versatility:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>The Ultimate Flavour Booster:</strong> A perfect dry rub for meats, poultry, and fish before grilling, roasting, or frying. It creates a beautiful, flavourful crust.</li>
+                            <li><strong>Rich & Aromatic Stews:</strong> Add a few tablespoons to your soups and stews to build a deep, complex flavour base. It is a traditional essential for many West African dishes.</li>
+                            <li><strong>A New Twist on Roasting:</strong> Sprinkle generously over roasted vegetables like potatoes, carrots, and sweet potatoes for an unforgettable side dish.</li>
+                            <li><strong>Marinades & Sauces:</strong> Mix with oil, lemon juice, or vinegar to create a vibrant marinade that infuses your food with a powerful kick.</li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Authentic Ghanaian Recipe:</strong> A traditional blend of spices passed down through generations.</li>
+                            <li><strong>100% Pure & Premium:</strong> Made with ethically sourced ingredients and contains no artificial colours, flavours, or preservatives.</li>
+                            <li><strong>Complex Flavour Profile:</strong> A perfect balance of fiery heat, aromatic warmth, and subtle, earthy notes.</li>
+                            <li><strong>Ready-to-Use:</strong> A convenient all-in-one mix that saves you time and effort in the kitchen.</li>
+                        </ul>
+                        
+                        <p>Bring the vibrant and unforgettable taste of Ghana to your home. Order our Authentic Ghanaian All-Purpose Spice Mix today and transform your cooking!</p>
+                    `,
+                    variants: [
+                        { weight: '1 Pack (200G)', price: 6.70 },
+                        { weight: '2 Packs (400G Total)', price: 13.30 },
+                        { weight: '3 Packs (600G Total)', price: 19.80 }
+                    ]
+                },
+                {
+                    id: 'aidan-fruit-prekese',
+                    name: 'Aidan Fruit - Prekese',
+                    category: ['spices'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Aidan+Fruit-Prekese',
+                    summary: 'Bring the unique and aromatic flavour of West African tradition to your kitchen with this pod-like fruit.',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">The Taste of Tradition: Authentic Ghanaian Aidan Fruit (Prekese)</h3>
+                        <p class="mb-4">Bring the unique and aromatic flavour of West African tradition to your kitchen with our premium Aidan Fruit, also known as Prekese. Sourced directly from the lush forests of Ghana, this pod-like fruit is a culinary treasure and a staple in Ghanaian cuisine. With its distinctive sweet, tart, and woody notes, Aidan Fruit is the essential ingredient that elevates soups and stews to an unforgettable level of flavour.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">What is Aidan Fruit (Prekese)?</h4>
+                        <p class="mb-4">Aidan Fruit (Tetrapleura tetraptera) is a pod from a native West African tree, revered for its deep, aromatic flavour and traditional uses. When added to hot dishes, it releases a complex profile that is both sweet and subtly tangy, with hints of cloves and star anise. It is the secret ingredient that gives many Ghanaian and Nigerian dishes their signature taste.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Our Ghanaian Prekese?</h4>
+                        <p class="mb-4">Our Aidan Fruit is hand-picked and naturally sun-dried to ensure its potency and purity. Sourced from small-scale farmers in Ghana, it represents not just a spice, but a piece of authentic culinary heritage. The careful processing preserves the fruit's full aroma and flavour, ensuring a superior product that is ready to transform your cooking.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Culinary and Health Benefits:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>The Flavour of West African Cuisine:</strong> An indispensable ingredient for traditional dishes like Banga soup, Palm Nut Soup, and other rich, flavourful stews. Just one pod is enough to infuse a whole pot with its unique taste.</li>
+                            <li><strong>Natural Aromatic Booster:</strong> Use a pod to add a unique depth of flavour to any savoury dish, from lentil soups to fish stews. It can be used whole and removed before serving, or ground into a powder.</li>
+                            <li><strong>A Natural Superfood:</strong> In traditional West African medicine, Aidan Fruit is highly valued for its reported health benefits. It is known for its anti-inflammatory properties and has been traditionally used to aid digestion and boost the immune system. It's a natural and holistic addition to a healthy diet.</li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>100% Pure & Unadulterated:</strong> Our dried pods are free from any additives or preservatives.</li>
+                            <li><strong>Ethically Sourced:</strong> We support local Ghanaian farmers and sustainable harvesting practices.</li>
+                            <li><strong>Aromatic & Potent:</strong> A small amount delivers a powerful and authentic flavour.</li>
+                            <li><strong>Versatile Use:</strong> Ideal for soups, stews, sauces, and traditional beverages.</li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">How to Use:</h4>
+                        <p class="mb-4">Simply break a piece of the pod and add it whole to your pot as you cook. Remove it before serving, or grind it into a powder for a stronger infusion.</p>
+                        
+                        <p>Unlock the rich, authentic flavours of Ghana. Order our premium Aidan Fruit (Prekese) today and make your next meal a journey of discovery.</p>
+                    `,
+                    variants: [
+                        { weight: '1 Pack', price: 3.90 },
+                        { weight: '2 Packs', price: 7.56 },
+                        { weight: '3 Packs', price: 11.13 }
+                    ]
+                },
+                {
+                    id: 'negro-pepper-hwentia',
+                    name: 'Negro Pepper - Hwentia',
+                    category: ['spices'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Negro+Pepper-Hwentia',
+                    summary: 'A Taste of Tradition: Authentic West African Negro Pepper',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">A Taste of Tradition: Authentic West African Negro Pepper</h3>
+                        <p class="mb-4">Unlock the rich, smoky, and aromatic flavour of West Africa with our premium Negro Pepper, also known as Whentia. This unique spice is a true culinary treasure, a staple in many traditional dishes. Sourced from the heart of the continent, our Negro Pepper offers a distinct, complex flavour that is both peppery and musky, with warm undertones of nutmeg and cubeb.</p>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">What is Negro Pepper?</h4>
+                        <p class="mb-4">Negro Pepper (<em>Xylopia aethiopica</em>) is a West African spice derived from the dried fruit of a climbing plant. It is known by many names across the continent, including Whentia, Kili Pepper, Guinea Pepper, and Grains of Selim. These long, thin pods are not hot like chilli peppers but instead provide a deep, resonant flavour that is essential to many traditional recipes.</p>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Culinary Uses Across Africa:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>Soups and Stews:</strong> A core ingredient in iconic African dishes. In Nigeria, it is crucial for a peppery taste in stews and the classic Isi Ewu (spicy goat head soup). In Ghana, it's a key spice in Light Soup and other vegetable or meat-based broths.</li>
+                            <li><strong>Spice Blends:</strong> It is often ground and mixed with other spices to create complex, all-purpose rubs and seasonings for grilled or roasted meats.</li>
+                            <li><strong>Beverages:</strong> In some traditions, Negro Pepper pods are infused in hot water to create an aromatic and warming tea, sometimes used for its traditional health benefits.</li>
+                            <li><strong>Fish Dishes:</strong> Its unique flavour pairs exceptionally well with seafood, adding a smoky, peppery layer to grilled or steamed fish.</li>
+                        </ul>
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>100% Pure & Unadulterated:</strong> Our dried pods are free from any additives or preservatives.</li>
+                            <li><strong>Authentic African Spice:</strong> The genuine product used for a wide range of traditional West and Central African dishes.</li>
+                            <li><strong>Complex Flavour Profile:</strong> A unique combination of peppery, smoky, and musky notes.</li>
+                            <li><strong>Versatile:</strong> Ideal for soups, stews, grills, and infusions.</li>
+                        </ul>
+                        <p>Bring the rich, authentic flavours of Africa to your home. Order our premium Negro Pepper (Whentia) today and transform your cooking!</p>
+                    `,
+                    variants: [
+                        { weight: '1 Pack (170G)', price: 3.90 },
+                        { weight: '2 Packs (340G Total)', price: 7.56 },
+                        { weight: '3 Packs (510G Total)', price: 11.10 }
+                    ]
+                },
+                {
+                    id: 'tom-brown',
+                    name: 'Tom Brown - Legume Mix Porridge',
+                    category: ['breakfast'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Tom+Brown',
+                    summary: 'A nutritious and filling porridge made from a mix of legumes and grains.',
+                    description: 'A nutritious and filling porridge made from a mix of legumes and grains.',
+                    variants: [
+                        { weight: '1 Pack (650G)', price: 4.75 },
+                        { weight: '2 Packs (1.3KG Total)', price: 9.20 },
+                        { weight: '3 Packs (1.95KG Total)', price: 13.50 }
+                    ]
+                },
+                {
+                    id: 'hominy-corn',
+                    name: 'Hominy Corn - Oblayo',
+                    category: ['breakfast'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Hominy+Corn',
+                    summary: 'The Taste of a Continent: Authentic African Hominy Corn (Oblayo)',
+                    description: `
+                        <h3 class="text-2xl font-bold text-chocolate mb-2">The Taste of a Continent: Authentic African Hominy Corn (Oblayo)</h3>
+                        <p class="mb-4">Bring the authentic, comforting flavours of Africa to your kitchen with our premium Hominy Corn, the essential ingredient for the beloved traditional dish, Oblayo. Sourced directly from the heart of the continent, our hominy corn is a versatile, nutritious, and wholesome grain that offers a unique texture and a mild, satisfying flavour.</p>
+
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">What is Hominy Corn?</h4>
+                        <p class="mb-4">Hominy is a classic African staple, made from dried corn kernels that have been treated in an age-old process. This treatment, known as nixtamalization, removes the tough outer hull, making the corn easier to digest and unlocking its natural nutrients. The result is a larger, puffier kernel with a tender, chewy texture that is perfect for a variety of dishes.</p>
+
+
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Why Our African Hominy Corn?</h4>
+                        <p class="mb-4">Our hominy corn is carefully selected and processed to ensure the highest quality. We bring you the authentic grain used to prepare Oblayo, a rich and hearty porridge that is a staple in many African homes. By choosing our product, you are getting the genuine taste and supporting the traditional farming methods that have sustained communities for generations.</p>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Culinary Versatility:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>The Heart of Oblayo:</strong> Our Hominy Corn is your key to recreating the classic African breakfast porridge. Simply cook it down with water and a touch of salt for a nutritious and filling meal. Add sugar, milk, or a touch of ginger powder for a sweet, warming flavour.</li>
+                            <li><strong>A Versatile Grain:</strong> Beyond Oblayo, hominy corn is a staple in many African dishes. In Nigeria, it's used to make ogi or akamu, a fermented porridge. In Southern Africa, it's a key ingredient in samp and beans or umngqusho, a popular stew. Its satisfying, chewy texture makes it a perfect addition to soups, stews, and side dishes across the continent.</li>
+                            <li><strong>A Nutritious Superfood:</strong> Hominy corn is an excellent source of dietary fibre, which is essential for healthy digestion. It is also a good source of energy, making it a perfect staple for a wholesome diet.</li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold text-chocolate mb-2">Product Features:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li><strong>100% Pure & Unadulterated:</strong> Our hominy corn is naturally processed without any additives or preservatives.</li>
+                            <li><strong>Authentic African Ingredient:</strong> The genuine product used for the traditional Oblayo porridge and other dishes.</li>
+                            <li><strong>Naturally Gluten-Free:</strong> A great option for those seeking gluten-free grains.</li>
+                            <li><strong>Versatile & Nutritious:</strong> A wholesome source of fibre and a perfect addition to many dishes.</li>
+                        </ul>
+                        
+                        <p>Bring the rich culinary heritage of Africa to your home. Order our premium African Hominy Corn (Oblayo) today and create delicious, nourishing meals!</p>
+                    `,
+                    variants: [
+                        { weight: '1 Pack (1KG)', price: 3.00 },
+                        { weight: '2 Packs (2KG Total)', price: 5.90 },
+                        { weight: '3 Packs (3KG Total)', price: 8.55 },
+                        { weight: '1 Pack (2KG)', price: 4.95 },
+                        { weight: '2 Packs (4KG Total)', price: 9.80 },
+                        { weight: '3 Packs (6KG Total)', price: 14.55 }
+                    ]
+                },
+                {
+                    id: 'maize-meal',
+                    name: 'Maize Meal - Corn Grits',
+                    category: ['breakfast'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Maize+Meal',
+                    summary: 'Finely ground maize for a versatile breakfast dish or side.',
+                    description: 'Finely ground maize for a versatile breakfast dish or side.',
+                    variants: [
+                        { weight: '1 Pack (800G)', price: 3.20 },
+                        { weight: '2 Packs (1.6KG Total)', price: 6.20 },
+                        { weight: '3 Packs (2.4KG Total)', price: 9.15 }
+                    ]
+                },
+                {
+                    id: 'hausa-koko',
+                    name: 'Hausa Koko - Spiced Millet Porridge',
+                    category: ['breakfast'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Hausa+Koko',
+                    summary: 'A flavorful and spicy millet porridge, a popular street food breakfast.',
+                    description: 'A flavorful and spicy millet porridge, a popular street food breakfast.',
+                    variants: [
+                        { weight: '1 Pack (500G)', price: 3.99 },
+                        { weight: '2 Packs (1KG Total)', price: 7.70 },
+                        { weight: '3 Packs (1.5KG Total)', price: 11.40 }
+                    ]
+                },
+                {
+                    id: 'gari-cassava-grits',
+                    name: 'Gari - Cassava Grits',
+                    category: ['other-foods'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Gari',
+                    summary: 'A staple made from grated cassava tubers, often consumed as a side dish or soaked in water with sugar and groundnuts.',
+                    description: 'A staple made from grated cassava tubers, often consumed as a side dish or soaked in water with sugar and groundnuts.',
+                    variants: [
+                        { weight: '1 Pack (1.5KG)', price: 3.99 },
+                        { weight: '2 Packs (3KG Total)', price: 7.60 },
+                        { weight: '3 Packs (4.5KG Total)', price: 11.10 },
+                        { weight: '20KG', price: 30.00 }
+                    ]
+                },
+                {
+                    id: 'kokonte-cassava-flour',
+                    name: 'Kokonte - Cassava Flour',
+                    category: ['other-foods'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Kokonte',
+                    summary: 'A dish made from fermented cassava flour, typically served with a groundnut soup or palm nut soup.',
+                    description: 'A dish made from fermented cassava flour, typically served with a groundnut soup or palm nut soup.',
+                    variants: [
+                        { weight: '1.5KG', price: 4.50 },
+                        { weight: '2 Packs (3KG Total)', price: 8.90 },
+                        { weight: '3 Packs (4.5KG Total)', price: 13.20 },
+                        { weight: '20KG', price: 35.00 }
+                    ]
+                },
+                {
+                    id: 'tuo-zaafi',
+                    name: 'Super smooth maize meal - Tuo Zaafi - Ugali',
+                    category: ['other-foods'],
+                    image: 'https://placehold.co/600x400/5c351c/FFFFFF?text=Tuo+Zaafi',
+                    summary: 'A popular dish made from maize flour, known for its smooth texture, and served with a variety of stews or soups.',
+                    description: 'A popular dish made from maize flour, typically served with a variety of stews or soups.',
+                    variants: [
+                        { weight: '1 Pack (800G)', price: 3.99 },
+                        { weight: '2 Packs (1.6KG Total)', price: 7.60 },
+                        { weight: '3 Packs (2.4KG Total)', price: 11.10 }
+                    ]
+                }
+            ];
+
+            // Mobile menu toggle
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Page navigation logic
+            function showPage(pageId) {
+                pages.forEach(page => {
+                    page.classList.remove('active');
+                    page.classList.add('hidden');
+                });
+                const targetPage = document.getElementById(pageId);
+                if (targetPage) {
+                    targetPage.classList.remove('hidden');
+                    targetPage.classList.add('active');
+                }
+                if (!mobileMenu.classList.contains('hidden')) {
+                     mobileMenu.classList.add('hidden');
+                }
+            }
+
+            // Function to render products for a given category
+            function renderCategoryProducts(category) {
+                const container = document.getElementById(`${category}-container`);
+                if (!container) return;
+                container.innerHTML = '';
+                const filteredProducts = products.filter(p => p.category.includes(category));
+
+                filteredProducts.forEach(product => {
+                    const productCard = document.createElement('div');
+                    productCard.className = 'bg-gray-50 rounded-3xl shadow-xl overflow-hidden transform transition-transform duration-300 hover:scale-105';
+                    productCard.innerHTML = `
+                        <img src="${product.image}" alt="${product.name}" class="w-full h-48 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-2xl font-semibold text-chocolate mb-2">${product.name}</h3>
+                            <p class="text-gray-600 mb-4">${product.summary}</p>
+                            <div class="flex flex-col sm:flex-row justify-center gap-2 mt-4">
+                                <a href="#" class="view-details-btn px-6 py-3 bg-chocolate text-white text-lg font-medium rounded-full hover:bg-gray-800 transition-colors duration-300 page-link" data-product-id="${product.id}" data-target="product-details-page">
+                                    View Details
+                                </a>
+                                <button class="quick-add-to-cart-btn px-6 py-3 border-2 border-chocolate text-chocolate text-lg font-medium rounded-full hover:bg-chocolate hover:text-white transition-colors duration-300" data-product-id="${product.id}">
+                                    Quick Add
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(productCard);
+                });
+            }
+
+            // Function to display the detailed product page
+            function showProductDetails(productId) {
+                const product = products.find(p => p.id === productId);
+                if (!product) {
+                    showModal('Product not found!');
+                    return;
+                }
+
+                document.getElementById('product-image').src = product.image;
+                document.getElementById('product-image').alt = product.name;
+                document.getElementById('product-title').textContent = product.name;
+                document.getElementById('product-description').innerHTML = product.description;
+
+                productWeightSelect.innerHTML = '';
+                product.variants.forEach((variant, index) => {
+                    const option = document.createElement('option');
+                    option.value = index;
+                    option.textContent = `${variant.weight} - £${variant.price.toFixed(2)}`;
+                    productWeightSelect.appendChild(option);
+                });
+
+                // Store product ID on the button for later use
+                detailedAddToCartButton.setAttribute('data-product-id', productId);
+                
+                showPage('product-details-page');
+            }
+
+            // Event listener for all page links, including the new "View Details" links
+            document.body.addEventListener('click', (event) => {
+                const link = event.target.closest('.page-link');
+                if (link) {
+                    event.preventDefault();
+                    const targetId = link.dataset.target;
+                    const productId = link.dataset.productId;
+
+                    if (targetId === 'product-details-page' && productId) {
+                        showProductDetails(productId);
+                    } else {
+                        showPage(targetId);
+                        // Render products if navigating to a category page
+                        if (targetId === 'cocoa-products' || targetId === 'butters-oils' || targetId === 'spices' || targetId === 'breakfast' || targetId === 'other-foods') {
+                            renderCategoryProducts(targetId);
+                        }
+                    }
+                }
+            });
+
+            // "Quick Add to Cart" functionality
+            document.body.addEventListener('click', (event) => {
+                const button = event.target.closest('.quick-add-to-cart-btn');
+                if (button) {
+                    const productId = button.dataset.productId;
+                    const product = products.find(p => p.id === productId);
+                    if (product && product.variants.length > 0) {
+                        const defaultVariant = product.variants[0];
+                        showModal(`${defaultVariant.weight} of ${product.name} added to cart for £${defaultVariant.price.toFixed(2)}!`);
+                    }
+                }
+            });
+
+            // "Add to Cart" on the detailed product page
+            detailedAddToCartButton.addEventListener('click', () => {
+                const productId = detailedAddToCartButton.dataset.productId;
+                const product = products.find(p => p.id === productId);
+                const selectedVariantIndex = productWeightSelect.value;
+                const selectedVariant = product.variants[selectedVariantIndex];
+                if (product && selectedVariant) {
+                    showModal(`${selectedVariant.weight} of ${product.name} added to cart for £${selectedVariant.price.toFixed(2)}!`);
+                }
+            });
+
+            // Show custom modal
+            function showModal(message) {
+                modalMessage.textContent = message;
+                modalContainer.classList.remove('hidden');
+                modalContainer.classList.add('flex');
+            }
+
+            // Hide custom modal
+            modalCloseButton.addEventListener('click', () => {
+                modalContainer.classList.add('hidden');
+                modalContainer.classList.remove('flex');
+            });
+            
+            // Hide modal if clicked outside
+            modalContainer.addEventListener('click', (e) => {
+                if (e.target.id === 'modal-container') {
+                    modalContainer.classList.add('hidden');
+                    modalContainer.classList.remove('flex');
+                }
+            });
+
+            // Set initial page to home
+            showPage('home');
+        });
+    </script>
+
+</body>
+</html>
